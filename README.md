@@ -16,8 +16,6 @@
 - [Usage Guide](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#usage-guide)
 - [OOP Design](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#oop-design)
 - [File Storage Format](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#file-storage-format)
-- [Known Limitations & Improvements](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#known-limitations--improvements
-
 ---
 
 ## Overview
