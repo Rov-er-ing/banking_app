@@ -1,4 +1,4 @@
-# 🏦 Tasin Coder Bank of India
+# Coder Bank of India
 
 > A C++ console-based banking system demonstrating Object-Oriented Programming principles — polymorphism, inheritance, and file-based persistent storage.
 
@@ -16,8 +16,7 @@
 - [Usage Guide](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#usage-guide)
 - [OOP Design](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#oop-design)
 - [File Storage Format](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#file-storage-format)
-- [Known Limitations & Improvements](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#known-limitations--improvements)
-- [License](https://claude.ai/chat/LICENSE)
+- [Known Limitations & Improvements](https://claude.ai/chat/5f1e9280-a565-4df4-84fe-8349a549e768#known-limitations--improvements
 
 ---
 
@@ -238,10 +237,5 @@ The global counter file `state-bank-of-india.txt` holds a single integer that is
 
 ---
 
-## License
-
-This project is open source and available under the [MIT License](https://claude.ai/chat/LICENSE).
-
----
 
 *Built with C++ as a demonstration of OOP fundamentals — abstract classes, virtual dispatch, and file-based persistence.*
